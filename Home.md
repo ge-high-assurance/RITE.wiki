@@ -27,7 +27,7 @@ Change directory to the parent folder of the unzip application rack.product.app.
 $ sudo xattr -rd com.apple.quarantine rite.product.app/
 ```
 Users can then just click on the `rite.product.app` icon to launch RITE.
-# Basic Functionalities Supported by Vxxxx
+# Basic Functionalities Supported by v0.5.0
 
 ## 1. Setting RITE Preferences
 
