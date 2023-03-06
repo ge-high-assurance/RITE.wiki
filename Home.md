@@ -14,7 +14,7 @@ This tutorial will give a brief overview of how to get started with RITE, connec
 
 For windows users, RITE is packaged as a compressed file. 
 
-To run RITE, just unzip the corresponding compressed file from the latest release. The resulting directory should look as the image below:
+To run RITE, just unzip the corresponding compressed file from the latest release ([v0.5.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.5.0)). The resulting directory should look as the image below:
 ![wp1](https://user-images.githubusercontent.com/66636651/223227565-15e238c8-467a-4c1e-99f9-515b2af3f70a.png)
 
 Users can then just click on the `RITE` icon to launch RITE.
