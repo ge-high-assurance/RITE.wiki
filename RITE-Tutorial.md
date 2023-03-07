@@ -101,7 +101,14 @@ To ingest a package from RITE into RACK, users can right click on the manifest.y
 
 ### 3.2 Create and Ingest a .zip File
 
-Note: Work under progress!
+RITE allows users to compress a folder structure containing an ingestion manifest file and to upload the compressed zip file directly to RACK, shown in the context menu option below. NOTE: Contents on RACK are cleared before uploading the zip file, similar to the RACK UI
+
+![image](https://user-images.githubusercontent.com/98990225/223426830-f863f4fa-6b85-43f4-a43f-97e8a1af13e2.png)
+
+
+This feature essential performs the same function as RACK UI ingestion using a compressed ingestion package. Additionally, the zip file is placed at the directory in which the top-level folder is situated in the filesystem. 
+
+![image](https://user-images.githubusercontent.com/98990225/223427306-ebfb8358-1dfb-44f4-ae1a-313fb2ca3186.png)
 
 ## 4. Viewing Information about the Ontology and Nodegroups Stored on RACK
 RITE allows users to view details about the ontology and nodegroups currently present in the RACK instance they are running in the background.
