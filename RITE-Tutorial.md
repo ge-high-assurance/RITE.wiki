@@ -162,6 +162,17 @@ For this example, we chose to save some dummy instance data as CSV files, which 
 
 ![cid5](https://user-images.githubusercontent.com/66636651/223224411-84e65d2e-5b4a-4f64-99df-449a8ef6376f.png)
 
+An additional feature that RITE provides to users is to "Autopopulate" 10 rows at the end of the CSV table by using values from the selected row. Empty cells are copied as is. Non-empty cells have a random number attached as a suffix starting from the first row that is appended to the end of the CSV table. The same random number is incremented by 1 and added as suffix to the next row's non-empty cells and the process repeats upto 10 rows. An example is given below, with the first image representing issue of command "Autopopulate ten rows", after selecting the first row in the CSV table. 
+
+![image](https://user-images.githubusercontent.com/98990225/223429565-28d5cb3b-986a-4e87-a66c-6220b945e9c5.png)
+
+After clicking autopopulate menu: 
+
+![image](https://user-images.githubusercontent.com/98990225/223431382-cedbd027-ebf5-4753-964b-796ceee9f114.png)
+
+
+Note: The autopopulate feature does not take into account the type of the CSV entries when creating 10 rows. It simply treats every cell as a string and concatenates a random number to its end. 
+ 
 
 ## 6. Executing Nodegroups Currently Loaded on RACK and Viewing Results
 
