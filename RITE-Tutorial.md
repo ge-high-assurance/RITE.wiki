@@ -213,6 +213,9 @@ Clicking on `Project` and selecting `Build Project` automatically creates the Ow
 
 ![smd2](https://user-images.githubusercontent.com/66636651/223227412-df3e4d83-362d-434a-b5c7-313a83f0a361.png)
 
+## 9. Integration with OSATE
+Currently, the RITE tool can be used together with the OSATE plugin. RITE is compatible with OSATE version [2.10.2](https://osate-build.sei.cmu.edu/download/osate/stable/2.10.2/). 
+
 
 ### **Note**: This wiki is constantly evolving and will be periodically updated to reflect the latest state of the RITE tool. 
 
