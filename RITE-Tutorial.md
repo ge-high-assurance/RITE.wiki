@@ -20,7 +20,7 @@ To run RITE, just unzip the corresponding compressed file from the latest releas
 
 Users can then just click on the `RITE` icon to launch RITE.
 
-## macOS
+## MacOS
 
 For Mac users, to run RITE, unzip the corresponding compressed file from the latest release and sanitize the application by running the following command on terminal.
 Change directory to the parent folder of the unzip application RITE.app. Execute the following command.
