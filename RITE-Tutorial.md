@@ -22,11 +22,11 @@ Users can then just click on the `RITE` icon to launch RITE.
 ## macOS
 
 For Mac users, to run RITE, unzip the corresponding compressed file from the latest release and sanitize the application by running the following command on terminal.
-Change directory to the parent folder of the unzip application rack.product.app. Execute the following command.
+Change directory to the parent folder of the unzip application RITE.app. Execute the following command.
 ```
-$ sudo xattr -rd com.apple.quarantine rite.product.app/
+$ sudo xattr -rd com.apple.quarantine RITE.app/
 ```
-Users can then just click on the `rite.product.app` icon to launch RITE.
+Users can then just click on the `RITE.app` icon to launch RITE.
 # Basic Functionalities Supported by v0.5.0
 
 ## 1. Setting RITE Preferences
