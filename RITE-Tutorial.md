@@ -106,7 +106,7 @@ RITE allows users to compress a folder structure containing an ingestion manifes
 ![image](https://user-images.githubusercontent.com/98990225/223426830-f863f4fa-6b85-43f4-a43f-97e8a1af13e2.png)
 
 
-This feature essential performs the same function as RACK UI ingestion using a compressed ingestion package. Additionally, the zip file is placed at the directory in which the top-level folder is situated in the filesystem. 
+This feature essentially performs the same function as RACK UI ingestion using a compressed ingestion package. Additionally, the zip file is placed at the directory in which the top-level folder is situated in the filesystem. 
 
 ![image](https://user-images.githubusercontent.com/98990225/223427306-ebfb8358-1dfb-44f4-ae1a-313fb2ca3186.png)
 
