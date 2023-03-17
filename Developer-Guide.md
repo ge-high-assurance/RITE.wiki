@@ -1,4 +1,4 @@
-# Commit, Merge and Review Guide
+# Coding Guide
 # RITE - Libraries
 
 There are two ways to add a library to RITE.
