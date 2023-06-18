@@ -6,7 +6,7 @@ This tutorial will give a brief overview of how to get started with RITE, connec
 
 ## Prerequisites:
 1. This tutorial assumes that users have the latest version of RACK already running in a docker container or VM. 
-2. Users must ensure that they have JAVA 11 installed (other JAVA versions have not been tested and may not be compatible).
+2. Users must ensure that they have JAVA 17 installed for Release v0.6.0 and JAVA 11 for Release v0.5.0 (other JAVA versions have not been tested and may not be compatible).
 
 # Installing and Launching RITE
 
