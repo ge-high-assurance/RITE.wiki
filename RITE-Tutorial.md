@@ -6,7 +6,7 @@ This tutorial will give a brief overview of how to get started with RITE, connec
 
 ## Prerequisites:
 1. This tutorial assumes that users have the latest version of RACK already running in a docker container or VM. 
-2. Users must ensure that they have JAVA 17 installed for Release v0.6.0 and JAVA 11 for Release v0.5.0 (other JAVA versions have not been tested and may not be compatible).
+2. Users must ensure that they have JAVA 17 installed for Release [v0.6.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.6.0) and JAVA 11 for Release [v0.5.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.5.0) (other JAVA versions have not been tested and may not be compatible).
 
 # Installing and Launching RITE
 
@@ -14,7 +14,7 @@ This tutorial will give a brief overview of how to get started with RITE, connec
 
 For windows users, RITE is packaged as a compressed file. 
 
-To run RITE, just unzip the corresponding compressed file from the latest release ([v0.5.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.5.0)). The resulting directory should look as the image below:
+To run RITE, just unzip the corresponding compressed file from the latest release ([v0.6.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.6.0)). The resulting directory should look as the image below:
 
 ![wp1](https://user-images.githubusercontent.com/66636651/223227565-15e238c8-467a-4c1e-99f9-515b2af3f70a.png)
 
