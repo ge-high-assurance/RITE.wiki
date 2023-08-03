@@ -156,7 +156,7 @@ After creating instances, users can select them using the checkboxes and choose 
 
 ![cid4](https://user-images.githubusercontent.com/66636651/223224183-2bdf20b8-6e0d-46a7-abf2-f657fadd10a4.png)
 
-If users choose to save the instances as CSV files, then a CSV file corresponding to the class is created in the location set as `RACK Project` in the RACK preferences page. A correspinding .yaml file is also automatically ceated that can be later added to the manifest.
+If users choose to save the instances as CSV files, then a CSV file corresponding to the class is created in the location set as `RACK Project` in the RACK preferences page. A corresponding .yaml file is also automatically created that can be later added to the manifest.
 
 For this example, we chose to save some dummy instance data as CSV files, which created a .csv and a .yaml file in the `instanceData` directory (in case these files do not automatically show up, users can right click on the directory in the Package Explorer and select `Refresh` from the context menu).  
 
