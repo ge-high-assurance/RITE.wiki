@@ -14,7 +14,7 @@ In the views that open up, click on the `Ontology Info` tab to see the informati
 Click on the `Nodegroup Info` tab to see the onformation about the nodegroups stored on RACK store.
 ![ov3](images/ont_ndgrp_info/3.png)
 
-### Go back to [Wiki Home](Home.md)
+### Go back to [Wiki Home](Home)
 
 <hr>
 Copyright (c) 2021-2023 General Electric Company, Galois, Inc.

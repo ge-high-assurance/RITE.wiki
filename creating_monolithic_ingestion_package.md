@@ -18,13 +18,13 @@ An ingestion package for RACK that has all required contents in a single directo
 
 ![step4](images/monolithic_ingestion/4.png)
 
-**Step 5.** You can now manually add sub-directories under the project or drag-and-drop them from other locations (see [here](add_projects.md) for more information on importing/creating projects). The manifest and other `.yaml` files should be added as appropriate (learn more about Manifests [here](manifests.md)).  
+**Step 5.** You can now manually add sub-directories under the project or drag-and-drop them from other locations (see [here](add_projects) for more information on importing/creating projects). The manifest and other `.yaml` files should be added as appropriate (learn more about Manifests [here](manifests)).  
 
 ![step5](images/monolithic_ingestion/5.png)
 
-**Step 6.** You can now [ingest your package into RACK](uploading_package.md).
+**Step 6.** You can now [ingest your package into RACK](uploading_package).
 
-### Go back to [Wiki Home](Home.md)
+### Go back to [Wiki Home](Home)
 
 <hr>
 Copyright (c) 2021-2023 General Electric Company, Galois, Inc.

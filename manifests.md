@@ -18,7 +18,7 @@ In some situations, for the sake of modularity, mainfests can be split into mult
 
 
 
-### Go back to [Wiki Home](Home.md)
+### Go back to [Wiki Home](Home)
 
 <hr>
 Copyright (c) 2021-2023 General Electric Company, Galois, Inc.

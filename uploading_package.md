@@ -19,7 +19,7 @@ There are two ways to upload a well-formed ingestion package into RACK as shown 
 ![uip1](images/ingestion/3.png)
 
 
-### Go back to [Wiki Home](Home.md)
+### Go back to [Wiki Home](Home)
 
 <hr>
 Copyright (c) 2021-2023 General Electric Company, Galois, Inc.

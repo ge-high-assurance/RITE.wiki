@@ -50,7 +50,7 @@ https://github.com/ge-high-assurance/RITE/assets/98990225/de4a1fe0-fcb5-43b7-8be
 https://github.com/ge-high-assurance/RITE/assets/98990225/eb57f632-ca17-4f27-b97d-d12abd294b00
 
 
-### Go back to [Wiki Home](Home.md)
+### Go back to [Wiki Home](Home)
 
 <hr>
 Copyright (c) 2021-2023 General Electric Company, Galois, Inc.

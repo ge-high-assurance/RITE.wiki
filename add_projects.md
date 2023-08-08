@@ -52,7 +52,7 @@
 ![step11](images/add_projects/na6.png)
 
 
-### Go back to [Wiki Home](Home.md)
+### Go back to [Wiki Home](Home)
 
 <hr>
 Copyright (c) 2021-2023 General Electric Company, Galois, Inc.

@@ -24,7 +24,7 @@ docker run -- detach -p 3030:3030 -p 8050:8050 -p 8080:80 -p 12050- 12091:12050-
 
 RACK should be now up and running!
 
-### Go back to [Wiki Home](Home.md)
+### Go back to [Wiki Home](Home)
 
 <hr>
 Copyright (c) 2021-2023 General Electric Company, Galois, Inc.

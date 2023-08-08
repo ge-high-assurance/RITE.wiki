@@ -125,7 +125,7 @@ This will open up an interface that allows users to drill up/down through the GS
 ![gsn18](images/gsn/s10.png)
 
 
-### Go back to [Wiki Home](Home.md)
+### Go back to [Wiki Home](Home)
 
 <hr>
 Copyright (c) 2021-2023 General Electric Company, Galois, Inc.

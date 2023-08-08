@@ -8,7 +8,7 @@ This wiki will give a brief overview of how to get started with RITE, connect it
 >[!IMPORTANT] 
 > 
 >## Prerequisites
->1. This wiki assumes that users have the latest version of RACK already running in a docker container or VM. For a detailed tutorial on installing RACK, visit [this link](https://github.com/ge-high-assurance/RACK/wiki#installation-instructions). Alternatively, a quick tutorial on setting up RACK on Windows using Docker can be found [here](setup_rack.md). 
+>1. This wiki assumes that users have the latest version of RACK already running in a docker container or VM. For a detailed tutorial on installing RACK, visit [this link](https://github.com/ge-high-assurance/RACK/wiki#installation-instructions). Alternatively, a quick tutorial on setting up RACK on Windows using Docker can be found [here](setup_rack). 
 > 
 >2. Users must ensure that they have JAVA 17 installed for Release [v0.7.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.7.0) (other JAVA versions have not been tested and may not be compatible).
 >
@@ -38,18 +38,18 @@ Users can then just click on the `RITE.app` icon to launch RITE.
 
 ## Basic Functionalities Supported by v0.7.0
 
-1. [Creating Monolithic Ingestion Packages](creating_monolithic_ingestion_package.md)
-2. [Creating Modular Ingestion Packages](creating_modular_ingestion_package.md)
-4. [Uploading Ingestion Packages into RACK](uploading_package.md)
-4. [Viewing Information about the Ontology and Nodegroups on RACK](ontology_nodegroups_info.md)
-5. [Executing Nodegroups Stored on RACK](execute_nodegroups.md)
-6. [Creating Instance Data for Testing the Ontology on RACK](create_instance_data.md)
-7. [Generating Ingestion Nodegroups for the Ontology on RACK](generate_ingestion_nodegroups.md)
-8. [Selectively Clearing Ontology and/or Data Graphs on RACK](clear_rack.md)
-9. [Automatically Generating GSN Assurance Cases using the Evidence on RACK](assurance_case_generation.md)
-10. [SADL Model Development](sadl_development.md)
+1. [Creating Monolithic Ingestion Packages](creating_monolithic_ingestion_package)
+2. [Creating Modular Ingestion Packages](creating_modular_ingestion_package)
+4. [Uploading Ingestion Packages into RACK](uploading_package)
+4. [Viewing Information about the Ontology and Nodegroups on RACK](ontology_nodegroups_info)
+5. [Executing Nodegroups Stored on RACK](execute_nodegroups)
+6. [Creating Instance Data for Testing the Ontology on RACK](create_instance_data)
+7. [Generating Ingestion Nodegroups for the Ontology on RACK](generate_ingestion_nodegroups)
+8. [Selectively Clearing Ontology and/or Data Graphs on RACK](clear_rack)
+9. [Automatically Generating GSN Assurance Cases using the Evidence on RACK](assurance_case_generation)
+10. [SADL Model Development](sadl_development)
 
-Apart from the above, RITE also has other useful features. Some video tutorials are available [here](video_tutorials.md). Get in touch to learn more!
+Apart from the above, RITE also has other useful features. Some video tutorials are available [here](video_tutorials). Get in touch to learn more!
 
 #### **Note**: This wiki is constantly evolving and will be periodically updated to reflect the latest state of the RITE tool. 
 
