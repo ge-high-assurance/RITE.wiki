@@ -5,7 +5,7 @@
 This wiki will give a brief overview of how to get started with RITE, connect it to RACK, and use some basic features.
 
 
->[!IMPORTANT] 
+>__Warning__ 
 > 
 >## Prerequisites
 >1. This wiki assumes that users have the latest version of RACK already running in a docker container or VM. For a detailed tutorial on installing RACK, visit [this link](https://github.com/ge-high-assurance/RACK/wiki#installation-instructions). Alternatively, a quick tutorial on setting up RACK on Windows using Docker can be found [here](setup_rack). 
