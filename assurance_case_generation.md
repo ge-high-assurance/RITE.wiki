@@ -62,7 +62,7 @@ The strategy patterns allow encoding information about domain-specific paths tha
 
 ![gsn7](images/gsn/7.PNG)
 
->[!NOTE] 
+>__IMPORTANT__ 
 >
 >#### Known limitations:
 >
