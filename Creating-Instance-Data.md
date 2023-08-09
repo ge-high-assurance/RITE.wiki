@@ -2,7 +2,7 @@
 
 Using RITE, users can quickly create instance data corresponding to the ontology currently present in the running RACK instance.
 
-**Note:** This tutorial assumes that the `RACK Project` directory has already been set ([see here](execute_nodegroups)). 
+**Note:** This tutorial assumes that the `RACK Project` directory has already been set ([see here](Executing-Nodegroups)). 
 
 **Step 1.** Bring up the `Ontology Info` tab and expand a namespace to see the classes in that namespace.
 
