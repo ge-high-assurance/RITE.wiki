@@ -18,11 +18,11 @@ An ingestion package for RACK that has all required contents in a single directo
 
 ![step4](images/monolithic_ingestion/4.png)
 
-**Step 5.** You can now manually add sub-directories under the project or drag-and-drop them from other locations (see [here](add_projects) for more information on importing/creating projects). The manifest and other `.yaml` files should be added as appropriate (learn more about Manifests [here](manifests)).  
+**Step 5.** You can now manually add sub-directories under the project or drag-and-drop them from other locations (see [here](Adding-Projects-and-Directories) for more information on importing/creating projects). The manifest and other `.yaml` files should be added as appropriate (learn more about Manifests [here](Manifests)).  
 
 ![step5](images/monolithic_ingestion/5.png)
 
-**Step 6.** You can now [ingest your package into RACK](uploading_package).
+**Step 6.** You can now [ingest your package into RACK](RACK-Ingestion).
 
 ### Go back to [Wiki Home](Home)
 
