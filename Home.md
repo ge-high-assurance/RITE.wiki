@@ -42,7 +42,7 @@ Users can then just click on the `RITE.app` icon to launch RITE.
 2. [Creating Modular Ingestion Packages](Modular-Ingestion-Packages)
 4. [Uploading Ingestion Packages into RACK](RACK-Ingestion)
 4. [Viewing Information about the Ontology and Nodegroups on RACK](Ontology-and-Nodegroup-Information)
-5. [Executing Nodegroups Stored on RACK](Executing-Nodegrouops)
+5. [Executing Nodegroups Stored on RACK](Executing-Nodegroups)
 6. [Creating Instance Data for Testing the Ontology on RACK](Creating-Instance-Data)
 7. [Generating Ingestion Nodegroups for the Ontology on RACK](Generating-Ingestion-Nodegroups)
 8. [Selectively Clearing Ontology and/or Data Graphs on RACK](Clearing-Contents-from-RACK)
