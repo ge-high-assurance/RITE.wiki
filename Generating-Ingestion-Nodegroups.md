@@ -3,7 +3,7 @@
 
 RITE allows users to create generic ingestion nodegroups for the ontology currently loaded on the running RACK instance. 
 
-**Note:** This tutorial assumes that the `RACK Project` directory has already been set ([see here](execute_nodegroups)). 
+**Note:** This tutorial assumes that the `RACK Project` directory has already been set ([see here](Executing-Nodegroups)). 
 
 **Step 1.** Click on the `RACK` menu and select the `Generate All Ingestion Nodegroups` option.
 
