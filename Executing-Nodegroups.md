@@ -1,6 +1,6 @@
 # Execute Nodegroups Stored on RACK
 
-RITE allows users to execute nodegroup[s stored in the RACK nodegroups store and display the results.]
+RITE allows users to execute nodegroups stored in the RACK nodegroups store and display the results.
 
 **Step 1.** Before one can execute nodegroups, one must select a directoy as the RACK Project so that the resultant `.csv` files can be stored there. To do this, right click on a directory from the Project Explorer view and click on `Set as RACK Project`.
 ![en1](images/execute_ndgrp/1.png)
