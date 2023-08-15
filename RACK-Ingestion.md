@@ -14,7 +14,7 @@ There are two ways to upload a well-formed ingestion package into RACK as shown 
 
 ## Manifest Import
 
-**Step 1.** Right click on the root-level manifest and select `Manifest Import`. The ingestion package will be uploaded to RACK. This option does not save the packahge as a `.zip` file.
+**Step 1.** Right click on the root-level manifest and select `Manifest Import`. The ingestion package will be uploaded to RACK. This option does not save the package as a `.zip` file.
 
 ![uip1](images/ingestion/3.png)
 
