@@ -5,7 +5,7 @@ RITE allows users to execute nodegroups stored in the RACK nodegroups store and 
 **Step 1.** Before one can execute nodegroups, one must select a directory as the RACK Project so that the resultant `.csv` files can be stored there. To do this, right click on a directory from the Project Explorer view and click on `Set as RACK Project`.
 ![en1](images/execute_ndgrp/1.png)
 
-**Step 2.** Then, navigate to the `Nodegroup Info` tab and select the checkmark infront of the nodegroup to be executed. (**Note:** Multiple nodegroups can be checked at this stage, but only one nodegroup can be executed at a time.)
+**Step 2.** Then, navigate to the `Nodegroup Info` tab and select the checkmark in front of the nodegroup to be executed. (**Note:** Multiple nodegroups can be checked at this stage, but only one nodegroup can be executed at a time.)
 
 ![en2](images/execute_ndgrp/2.png)
 
