@@ -8,7 +8,7 @@ To allow instantiation of GSN elements in RACK, we have created a GSN CORE ontol
 
 ![gsn1](images/gsn/1.png)
 
-The GSN CORE Ontology allows formalizing the verbiage of the GSN Community Standard V2. However, to make meaningful GSN fragments from RACK, it is necessary to be able to annotate project-specific RACK evidence artifacts with the GSN elements like goals, strategies, and contexts. The GSN PATTERN CORE ontology is a template that can be used to encode project-specific information as custom project-specific GSN patterns. These patterns can be used by the Automtic GSN Inference Engine to connect the project-specific RACK data to the GSN standard.
+The GSN CORE Ontology allows formalizing the verbiage of the GSN Community Standard V2. However, to make meaningful GSN fragments from RACK, it is necessary to be able to annotate project-specific RACK evidence artifacts with the GSN elements like goals, strategies, and contexts. The GSN PATTERN CORE ontology is a template that can be used to encode project-specific information as custom project-specific GSN patterns. These patterns can be used by the Automatic GSN Inference Engine to connect the project-specific RACK data to the GSN standard.
 
 ## GSN PATTERN CORE for Connections
 
