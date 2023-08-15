@@ -14,7 +14,7 @@ The GSN CORE Ontology allows formalizing the verbiage of the GSN Community Stand
 
 The connections patterns allow users to encode useful information to the GSN elements such as:
 
-1. If a goal/strategy has been developed (i.e., completely supported by their children)
+1. If a goal/strategy has been developed (i.e., completely supported by its children)
 2. If a solution is supportive of its parent
 3. The context of a goal
 4. The actual data item that defines a solution node
@@ -51,14 +51,14 @@ These encode information about goal-subgoal relationships between the classes in
 
 ### Evidence Patterns
 
-These encode information about which classes in the ontology can be used as leaf level evidences and how to interpret their values as supportive/non-supportive.
+These encode information about which classes in the ontology can be used as leaf-level evidences and how to interpret their values as supportive/non-supportive.
 
 ![gsn6](images/gsn/6.png)
 
 
 ## GSN Path Inference from Patterns
 
-The strategy patterns allow encoding information about domain-specific paths that can be used to instantiate the GSN fragments. For example the strategy patterns shown above contain infomation about the possible SubDD_Req --> TEST_STATUS path from the OEM Ontology as shown below.
+The strategy patterns allow encoding information about domain-specific paths that can be used to instantiate the GSN fragments. For example the strategy patterns shown above contain information about the possible SubDD_Req --> TEST_STATUS path from the OEM Ontology as shown below.
 
 ![gsn7](images/gsn/7.PNG)
 
