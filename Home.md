@@ -33,7 +33,7 @@ Change directory to the parent folder of the unzip application RITE.app. Execute
 ```
 $ sudo xattr -rd com.apple.quarantine RITE.app/
 ```
-Users can then just click on the `RITE.app` icon to launch RITE.
+Users can then just double-click on the `RITE.app` icon to launch RITE.
 
 
 ## Basic Functionalities Supported by v0.7.0
