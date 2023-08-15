@@ -83,7 +83,7 @@ The strategy patterns allow encoding information about domain-specific paths tha
 
 ## Using RITE to Automatically Generate GSN Fragments
 
-**Step 1.**  Click on `Window` and select `Preferences`. 
+**Step 1.**  Click on `Window` (on a Mac, click on `Eclipse`) and select `Preferences`. 
 
 ![gsn9](images/gsn/s1.png)
 
