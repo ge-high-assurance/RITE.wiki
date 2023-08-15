@@ -1,7 +1,7 @@
 
 # SADL Model Development
 
-RITE is integrated with the SADl Eclipse plugin which allows users to develop and build SADL projects like they would do using the normal SADl Eclipse environment.
+RITE is integrated with the SADL Eclipse plugin, which allows users to develop and build SADL projects like they would do using the normal SADL Eclipse environment.
 
 ![sd1](images/sadl_dev/1.png)
 
