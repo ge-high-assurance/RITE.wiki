@@ -5,22 +5,31 @@ RITE allows users to execute nodegroups stored in the RACK nodegroups store and 
 **Step 1.** Before one can execute nodegroups, one must select a directory as the RACK Project so that the resultant `.csv` files can be stored there. To do this, right click on a directory from the Project Explorer view and click on `Set as RACK Project`.
 ![en1](images/execute_ndgrp/1.png)
 
-**Step 2.** Then, navigate to the `Nodegroup Info` tab and select the checkmark in front of the nodegroup to be executed. (**Note:** Multiple nodegroups can be checked at this stage, but only one nodegroup can be executed at a time.)
+**Step 2.** Then, navigate to the `Nodegroup Info` tab and right click on the nodegroup to be executed. Then select `Query Nodegroup`.
 
 ![en2](images/execute_ndgrp/2.png)
 
-**Step 2.** Once the checkmark for a nodegroup has been selected, right click on the checked nodegroup and select `Query Nodegroup(s)`.
+
+**Step 3.** In the pop up that appears, select the data graph to query and click on `Execute Query Nodegroup`.
 
 ![en3](images/execute_ndgrp/3.png)
 
-**Step 4.** In the pop up that appears, select the data graph to query and click on `Execute Query Nodegroup`.
+**Step 4.** After execution, the results are shown in the `Query Results` tab. To view the raw `.csv` files generated, navigate to the newly-created `QueryResults` directory under the directory that was set as the RACK Project.  
 
 ![en4](images/execute_ndgrp/4.png)
 
-**Step 5.** After execution, the results are shown in the `Query Results` tab. To view the raw `.csv` files generated, navigate to the newly-created `QueryResults` directory under the directory that was set as the RACK Project.  
+
+### Deleting Nodegroups
+
+
+**Step 1.** Users can also delete the nodegroups on RACK by selecting one or more nodegroups, right clicking on any selection, and then selecting `Delete Nodegroup(s)` button. 
 
 ![en5](images/execute_ndgrp/5.png)
 
+**Step 2.** A pop-up will show the number of nodegroups selected for deletion. Press `Ok` to delete the selected nodegroups.
+
+
+![en6](images/execute_ndgrp/6.png)
 
 
 ### Go back to [Wiki Home](Home)

@@ -1,22 +1,34 @@
 # Uploading Ingestion Packages into RACK
 
-There are two ways to upload a well-formed ingestion package into RACK as shown below.
+RITE allows ingestion packages to b uploaded to RACK or saved as a `.zip` file for sharing.
 
-## Upload as Ingestion Package and Save Locally as a `.zip` File
+## Upload as Ingestion Package to RACK
+
+This can be done in two following ways: 
+
+### Upload as Ingestion Package
 
 **Step 1.** Right click on the root directory of the package and select `Upload as Ingestion Package`
 
 ![uip1](images/ingestion/1.png)
 
-**Step 2.** In the dialogue box that opens, select a location to save the .zip file. You may also rename the file at this step. Once the `Save` button is clicked, the ingestion package is uploaded to RACK and also saved in the selected location as a `.zip` file. 
+
+### Manifest Import
+
+**Step 1.** Right click on the root-level manifest and select `Manifest Import`. The ingestion package will be uploaded to RACK. 
 
 ![uip1](images/ingestion/2.png)
 
-## Manifest Import
 
-**Step 1.** Right click on the root-level manifest and select `Manifest Import`. The ingestion package will be uploaded to RACK. This option does not save the package as a `.zip` file.
+## Save as a `.zip` File
+
+**Step 1.** Right click on the root directory of the package and select `Save Ingestion Package as Zip`
 
 ![uip1](images/ingestion/3.png)
+
+**Step 2.** In the dialogue box that opens, select a location to save the .zip file. You may also rename the file at this step. Once the `Save` button is clicked, the ingestion package is saved in the selected location as a `.zip` file. 
+
+![uip1](images/ingestion/4.png)
 
 
 ### Go back to [Wiki Home](Home)
