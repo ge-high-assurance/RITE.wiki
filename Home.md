@@ -13,6 +13,9 @@ This wiki will give a brief overview of how to get started with RITE, connect it
 >2. Users must ensure that they have JAVA 17 installed for Release [v0.7.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.7.0) (other JAVA versions have not been tested and may not be compatible).
 >
 >3. Users can find the sample ingestion package used in the rest of the wiki [here](https://github.com/ge-high-assurance/RITE/tree/main/examples/ingestion-packages/OEM-Ingestion-Package).
+>
+>4. It is expected that users reading this wiki will already be familiar with the [RACK tool](https://github.com/ge-high-assurance/RACK). However, a gloassy of terms for quick reference can be found [here](glossary).
+
 
 ## Installing and Launching RITE
 
