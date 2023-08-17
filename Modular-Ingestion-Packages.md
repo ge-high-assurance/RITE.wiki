@@ -1,4 +1,4 @@
-# Creating Monolithic Ingestion Packages
+# Creating Modular Ingestion Packages
 
 RITE allows users to generate ingestion packages without needing to manually put all the necessary files in the same directory. We call such ingestion packages "modular". This can be achieved through the following steps:
 
