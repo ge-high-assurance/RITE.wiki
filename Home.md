@@ -14,7 +14,7 @@ This wiki will give a brief overview of how to get started with RITE, connect it
 >
 >3. Users can find the sample ingestion package used in the rest of the wiki [here](https://github.com/ge-high-assurance/RITE/tree/main/examples/ingestion-packages/OEM-Ingestion-Package).
 >
->4. It is expected that users reading this wiki will already be familiar with the [RACK tool](https://github.com/ge-high-assurance/RACK). However, a gloassy of terms for quick reference can be found [here](glossary).
+>4. It is expected that users reading this wiki will already be familiar with the [RACK tool](https://github.com/ge-high-assurance/RACK). However, a glossary of terms for quick reference can be found [here](glossary).
 
 
 ## Installing and Launching RITE
