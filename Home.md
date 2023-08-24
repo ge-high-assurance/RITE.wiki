@@ -27,7 +27,7 @@ To run RITE, just unzip the corresponding compressed file from the latest releas
 
 ![win_dir](images/home/win_dir.PNG)
 
-Users can then just click on the `RITE` application icon to launch RITE.
+Users can then just double-click on the `RITE` application icon to launch RITE.
 
 ### MacOS
 
