@@ -48,7 +48,7 @@ Users can then just double-click on the `RITE.app` icon to launch RITE.
 5. [Executing Nodegroups Stored on RACK](Executing-Nodegroups)
 6. [Creating Instance Data for Testing the Ontology on RACK](Creating-Instance-Data)
 7. [Generating Ingestion Nodegroups for the Ontology on RACK](Generating-Ingestion-Nodegroups)
-8. [Selectively Clearing Ontology and/or Data Graphs on RACK](Clearing-Contents-from-RACK)
+8. [Selectively Clearing Ontology and/or Data Graphs on RACK](Clear-RACK)
 9. [Automatically Generating GSN Assurance Cases using the Evidence on RACK](GSN-Assurance-Case-Generation)
 10. [SADL Model Development](SADL-IDE)
 
