@@ -8,7 +8,7 @@ This wiki will give a brief overview of how to get started with RITE, connect it
 >__IMPORTANT__ 
 > 
 >## Prerequisites
->1. This wiki assumes that users have the latest version of RACK already running in a docker container or VM. For a detailed tutorial on installing RACK, visit [this link](https://github.com/ge-high-assurance/RACK/wiki#installation-instructions). Alternatively, a quick tutorial on setting up RACK on Windows using Docker can be found [here](Quick-RACK-Setup). 
+>1. This wiki assumes that users have the latest version of RACK ([v13.0](https://github.com/ge-high-assurance/RACK/releases/tag/v12.0)) already running in a docker container or VM. For a detailed tutorial on installing RACK, visit [this link](https://github.com/ge-high-assurance/RACK/wiki#installation-instructions). Alternatively, a quick tutorial on setting up RACK on Windows using Docker can be found [here](Quick-RACK-Setup). 
 > 
 >2. Users must ensure that they have JAVA 17 installed for Release [v0.7.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.7.0) (other JAVA versions have not been tested and may not be compatible).
 >
