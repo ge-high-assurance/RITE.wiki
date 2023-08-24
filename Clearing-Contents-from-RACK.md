@@ -1,3 +1,22 @@
+# Clearing Contents from RACK
+
+Using RITE, users can easily delete data/model graphs and nodegroups from RACK 
+
+**Step 1.** Click on the `RACK` menu and select the `Clear RACK` option.
+
+![cl1](images/clear/1.png)
+
+**Step 2.** A new window will open that wil list all the model and data graphs on RACK. To ensure that the latest information is being displayed, users can click on the `Refresh` button.
+
+![cl2](images/clear/2.png)
+
+**Step 3.** Once selections are made, click on `Confirm`.
+
+![cl3](images/clear/3.png)
+
+**Step 4.** In case the `Delete all nodegroups` button was selected, an additional pop-up will appear. Click on `OK` to proceed.
+
+![cl4](images/clear/4.png)
 
 
 
