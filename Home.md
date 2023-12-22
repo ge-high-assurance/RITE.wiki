@@ -38,6 +38,13 @@ $ sudo xattr -rd com.apple.quarantine RITE.app/
 ```
 Users can then just double-click on the `RITE.app` icon to launch RITE.
 
+## After launching RITE
+RITE has features that generate nodegroups or csv files that need to saved to a specific folder. To facilitate this, the user needs to configure a RACK project.  The RACK project can be configured in two ways:
+
+**Option A** : Configure the RACK project in `RACK Preference page`, [example](images/set_rack/Preference-page-RACK-project.png)
+
+**Option B** : Right click a project in Project Explorer -> `Set as RACK Project` ([example](images/setup_rack/set-as-RACK-project.png))
+ 
 
 ## Basic Functionalities Supported by v0.7.0
 
