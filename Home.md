@@ -8,9 +8,9 @@ This wiki will give a brief overview of how to get started with RITE, connect it
 >__IMPORTANT__ 
 > 
 >## Prerequisites
->1. This wiki assumes that users have the latest version of RACK ([v13.0](https://github.com/ge-high-assurance/RACK/releases/tag/v13.0)) already running in a docker container or VM. For a detailed tutorial on installing RACK, visit [this link](https://github.com/ge-high-assurance/RACK/wiki#installation-instructions). Alternatively, a quick tutorial on setting up RACK on Windows using Docker can be found [here](Quick-RACK-Setup). 
+>1. This wiki assumes that users have the latest version of RACK ([v14.0](https://github.com/ge-high-assurance/RACK/releases/tag/v14.0)) already running in a docker container or VM. For a detailed tutorial on installing RACK, visit [this link](https://github.com/ge-high-assurance/RACK/wiki#installation-instructions). Alternatively, a quick tutorial on setting up RACK on Windows using Docker can be found [here](Quick-RACK-Setup). 
 > 
->2. Users must ensure that they have JAVA 17 installed for Release [v0.7.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.7.0) (other JAVA versions have not been tested and may not be compatible).
+>2. Users must ensure that they have JAVA 17 installed for Release [v1.0](https://github.com/ge-high-assurance/RITE/releases/tag/v1.0) (other JAVA versions have not been tested and may not be compatible).
 >
 >3. Users can find the sample ingestion package used in the rest of the wiki [here](https://github.com/ge-high-assurance/RITE/tree/main/examples/ingestion-packages/OEM-Ingestion-Package).
 >
@@ -23,7 +23,7 @@ This wiki will give a brief overview of how to get started with RITE, connect it
 
 For windows users, RITE is packaged as a compressed file. 
 
-To run RITE, just unzip the corresponding compressed file from the latest release ([v0.7.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.7.0)). The resulting directory should look as the image below:
+To run RITE, just unzip the corresponding compressed file from the latest release ([v1.0](https://github.com/ge-high-assurance/RITE/releases/tag/v1.0)). The resulting directory should look as the image below:
 
 ![win_dir](images/home/win_dir.PNG)
 
@@ -31,7 +31,7 @@ Users can then just double-click on the `RITE` application icon to launch RITE.
 
 ### MacOS
 
-For Mac users, to run RITE, unzip the corresponding compressed file from the latest release ([v0.7.0](https://github.com/ge-high-assurance/RITE/releases/tag/v0.7.0)) and sanitize the application by running the following command on terminal.
+For Mac users, to run RITE, unzip the corresponding compressed file from the latest release ([v1.0](https://github.com/ge-high-assurance/RITE/releases/tag/v1.0)) and sanitize the application by running the following command on terminal.
 Change directory to the parent folder of the unzip application RITE.app. Execute the following command.
 ```
 $ sudo xattr -rd com.apple.quarantine RITE.app/
@@ -46,7 +46,7 @@ RITE has features that generate nodegroups or csv files that need to saved to a 
 **Option B** : Right click a project in Project Explorer -> `Set as RACK Project` ([example](images/setup_rack/set-as-RACK-project.png))
  
 
-## Basic Functionalities Supported by v0.7.0
+## Basic Functionalities Supported by v1.0
 
 1. [Creating Monolithic Ingestion Packages](Monolithic-Ingestion-Packages)
 2. [Creating Modular Ingestion Packages](Modular-Ingestion-Packages)
