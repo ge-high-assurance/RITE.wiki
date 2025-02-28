@@ -65,7 +65,7 @@ Apart from the above, RITE also has other useful features. Some video tutorials 
 #### **Note**: This wiki is constantly evolving and will be periodically updated to reflect the latest state of the RITE tool. 
 
 <hr>
-Copyright (c) 2021-2023 General Electric Company, Galois, Inc.
+Copyright (c) 2021-2025 GE Aerospace, Galois, Inc.
 
 All Rights Reserved
 
