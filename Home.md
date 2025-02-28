@@ -57,7 +57,7 @@ RITE has features that generate nodegroups or csv files that need to saved to a 
 7. [Generating Ingestion Nodegroups for the Ontology on RACK](Generating-Ingestion-Nodegroups)
 8. [Selectively Clearing Ontology and/or Data Graphs on RACK](Clear-RACK)
 9. [Automatically Generating GSN Assurance Cases using the Evidence on RACK](GSN-Assurance-Case-Generation)
-10. [(Proof-of-Concept) ompliance Reports](pdfs/reporting-tutorial.pdf)
+10. [(Proof-of-Concept) DO-178C and ARP4754A Compliance Summaries](pdfs/reporting-tutorial.pdf)
 11. [SADL Model Development](SADL-IDE)
 
 Apart from the above, RITE also has other useful features. Some video tutorials are available [here](Video-Tutorials). Get in touch to learn more!
