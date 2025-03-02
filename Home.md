@@ -1,12 +1,3 @@
----
-html:
-  embed_local_images: false
-  embed_svg: true
-  offline: false
-  toc: true
-print_background: false
----
-
 ![rite_logo](images/home/logo.png)
 
 # RITE WIKI 
