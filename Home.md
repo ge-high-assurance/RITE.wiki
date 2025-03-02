@@ -1,9 +1,20 @@
+---
+html:
+  embed_local_images: false
+  embed_svg: true
+  offline: false
+  toc: true
+print_background: false
+---
+
 ![rite_logo](images/home/logo.png)
 
 # RITE WIKI 
 
 This wiki will give a brief overview of how to get started with RITE, connect it to RACK, and use some basic features.
 
+## Table of Contents
+[TOC]
 
 >__IMPORTANT__ 
 > 
@@ -50,7 +61,7 @@ RITE has features that generate nodegroups or csv files that need to saved to a 
 
 1. [Creating Monolithic Ingestion Packages](Monolithic-Ingestion-Packages)
 2. [Creating Modular Ingestion Packages](Modular-Ingestion-Packages)
-4. [Uploading Ingestion Packages into RACK](RACK-Ingestion)
+3. [Uploading Ingestion Packages into RACK](RACK-Ingestion)
 4. [Viewing Information about the Ontology and Nodegroups on RACK](Ontology-and-Nodegroup-Information)
 5. [Executing Nodegroups Stored on RACK](Executing-Nodegroups)
 6. [Creating Instance Data for Testing the Ontology on RACK](Creating-Instance-Data)

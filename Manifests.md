@@ -21,7 +21,7 @@ In some situations, for the sake of modularity, mainfests can be split into mult
 ### Go back to [Wiki Home](Home)
 
 <hr>
-Copyright (c) 2021-2023 General Electric Company, Galois, Inc.
+Copyright (c) 2021-2025 GE Aerospace, Galois, Inc.
 
 All Rights Reserved
 

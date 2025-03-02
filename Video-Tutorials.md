@@ -51,7 +51,7 @@ https://github.com/ge-high-assurance/RITE/assets/98990225/d07f1a0a-0243-49be-997
 ### Go back to [Wiki Home](Home)
 
 <hr>
-Copyright (c) 2021-2023 General Electric Company, Galois, Inc.
+Copyright (c) 2021-2025 GE Aerospace, Galois, Inc.
 
 All Rights Reserved
 

@@ -24,7 +24,7 @@ RITE allows users to generate ingestion packages without needing to manually put
 ### Go back to [Wiki Home](Home)
 
 <hr>
-Copyright (c) 2021-2023 General Electric Company, Galois, Inc.
+Copyright (c) 2021-2025 GE Aerospace, Galois, Inc.
 
 All Rights Reserved
 
