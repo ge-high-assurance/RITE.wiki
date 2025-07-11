@@ -5,7 +5,6 @@
 This wiki will give a brief overview of how to get started with RITE, connect it to RACK, and use some basic features.
 
 ## Table of Contents
-[TOC]
 
 >__IMPORTANT__ 
 > 
